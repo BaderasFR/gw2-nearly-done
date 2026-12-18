@@ -1,0 +1,18 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Fichiers générés par l'outil (reflètent un compte de joueur : ne pas publier)
+gw2_finisseur*.html
+gw2_finisseur_*.csv
+gw2_finisseur_cache_*.json
+gw2_finisseur_skins.json
+
+# Secrets
+.env
+*.key
